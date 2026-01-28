@@ -1,10 +1,16 @@
 ---
 import PrimaryLayout from '../layouts/PrimaryLayout.astro';
 import FeaturedArticle from '../components/FeaturedArticle.astro';
+import NewArticle from '../components/NewArticle.astro';
+import PopularArticle from '../components/PopularArticle.astro';
 ---
 
 <PrimaryLayout>
-    <FeaturedArticle/>
+    <div class="flex gap-6">
+        <FeaturedArticle/>
+        <NewArticle/>
+    </div>
+    <PopularArticle/>
 </PrimaryLayout>
 
 
